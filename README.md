@@ -1,40 +1,25 @@
-<div align="center">
+**Pow // Roblox Developer**
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0072ff&height=280&section=header&text=Pow&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Roblox%20Scripter%20//%20180M+%20Visits&descAlignY=55&descAlign=50" width="100%"/>
+Junior Event Organizer • Scripter • Frontend Dev
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=ffffff&center=true&vCenter=true&width=600&lines=Building+Systems;Fixing+Bugs;Bringing+Ideas+to+Life;5+Years+Experience" alt="Typing SVG" />
-  </a>
+17-year-old developer in Colorado. I've spent about six years scripting on Roblox and recently started hosting developer events. I enjoy cybersecurity and white hat hacking. Outside of development I am likely watching anime, listening to music, or messing with some retro console. 
 
-  <p>
-    <a href="https://twitter.com/PowScripts">
-      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-    </a>
-    <a href="https://discord.com/users/960348815695675404">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-    </a>
-    <a href="https://www.roblox.com/users/3365639978/profile">
-      <img src="https://img.shields.io/badge/Roblox-232527?style=for-the-badge&logo=roblox&logoColor=white" />
-    </a>
-  </p>
+**Tech Stack**
 
-</div>
+![Lua](https://skillicons.dev/icons?i=lua,js,ts,react,nextjs,nodejs,python,firebase,vscode,github&perline=10)
 
-<br />
+**Stats**
 
-<div align="center">
-  <h3>🖥️ Tech Stack</h3>
-  <img src="https://skillicons.dev/icons?i=lua,html,css,js,ts,nodejs,python,vscode,sublime,cpp,react,nextjs,firebase,github&perline=7" />
-</div>
+- Combined place visits: 190M+
+- Scripting since: 2019
+- Currently building: KUROBA (anime streaming frontend, React + AniList API)
 
-<br />
+**Latest work**
 
-<div align="center">
-</div>
+- [KUROBA](#) — anime streaming frontend
+- [WiiMedic](#) — diagnostic tool for Wii hardware issues
+- [AnimuSearch](#) — anime discovery tool
 
-<br />
+**Find me**
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Place%20Visits-180M+-white?style=for-the-badge&logo=roblox&logoColor=black&labelColor=white&color=0072ff" />
-  <img src="https://img.shields.io/badge/Est.-2018-red?style=for-the-badge&color=DC143C" />
-</div>
+[X](https://twitter.com/PowFPS1) · [Discord](https://discord.com/users/960348815695675404) · [Roblox](https://www.roblox.com/users/3365639978/profile)
