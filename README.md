@@ -18,7 +18,7 @@ Junior Event Organizer • Scripter • Frontend Dev
 
 - KUROBA — anime streaming frontend
 - WiiMedic — diagnostic tool for Wii hardware issues
-- AnimuSearch — anime discovery tool
+- AnimuSearch — romance anime discovery app
 
 **Find me**
 
