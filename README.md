@@ -1,6 +1,6 @@
 **Pow // Roblox Developer**
 
-Junior Event Organizer • Scripter • Frontend Dev
+Event Organizer • Scripter • Frontend Dev
 
 17-year-old developer in Colorado. I've spent about six years scripting on Roblox and recently started hosting developer events. I enjoy cybersecurity and white hat hacking. Outside of development I am likely watching anime, listening to music, or messing with some retro console. 
 
