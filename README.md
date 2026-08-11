@@ -10,7 +10,7 @@ Event Organizer • Scripter • Frontend Dev
 
 **Stats**
 
-- Combined place visits: 190M+
+- Combined place visits: 200M+
 - Scripting since: 2019
 - Currently building: KUROBA (anime streaming frontend, React + AniList API)
 
